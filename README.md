@@ -31,7 +31,7 @@ The lab is designed to:
 
 | Component | Purpose |
 |---|---|
-| Windows 11 VM | Target system |
+| Windows 10 VM | Target system |
 | Sysmon | Advanced telemetry collection |
 | Atomic Red Team | Adversary simulation |
 | Microsoft Sentinel | Log analysis & detections |
