@@ -1,1 +1,21 @@
-
+DeviceProcessEvents
+| where InitiatingProcessFileName in~ (
+    "winword.exe",
+    "excel.exe",
+    "outlook.exe",
+    "powerpnt.exe"
+)
+| where FileName in~ (
+    "powershell.exe",
+    "cmd.exe",
+    "wscript.exe",
+    "cscript.exe",
+    "mshta.exe"
+)
+| project TimeGenerated,
+          AccountName,
+          FileName,
+          ProcessCommandLine,
+          InitiatingProcessFileName,
+          InitiatingProcessCommandLine
+| order by TimeGenerated desc
