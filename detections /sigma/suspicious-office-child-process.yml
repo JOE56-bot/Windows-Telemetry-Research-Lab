@@ -1,1 +1,42 @@
+title: Suspicious Office Application Spawning Command Execution
+id: 9f2c1a8b-4e3d-4a77-8b12-office-lolbin
+status: experimental
+description: Detects Office applications spawning command or scripting engines which may indicate malicious macro or phishing activity.
+author: Your Name
+date: 2026-06-14
 
+logsource:
+  product: windows
+  category: process_creation
+
+detection:
+  selection_parent:
+    ParentImage|endswith:
+      - '\winword.exe'
+      - '\excel.exe'
+      - '\powerpnt.exe'
+      - '\outlook.exe'
+
+  selection_child:
+    Image|endswith:
+      - '\powershell.exe'
+      - '\cmd.exe'
+      - '\wscript.exe'
+      - '\cscript.exe'
+      - '\mshta.exe'
+
+  condition: selection_parent and selection_child
+
+fields:
+  - Image
+  - ParentImage
+  - CommandLine
+  - ParentCommandLine
+
+level: high
+
+tags:
+  - attack.execution
+  - attack.t1059
+  - attack.t1204
+  - mitre.attack
