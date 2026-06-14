@@ -1,1 +1,4 @@
-
+DeviceProcessEvents
+| where FileName =~ "powershell.exe"
+| where ProcessCommandLine has "-enc"
+| project TimeGenerated, AccountName, ProcessCommandLine, InitiatingProcessFileName
