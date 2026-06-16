@@ -10,8 +10,10 @@ logsource:
 
 detection:
   selection:
-    Image|endswith: '\powershell.exe'
-    CommandLine|contains: '-enc'
+  Image|endswith: '\powershell.exe'
+  CommandLine|contains:
+    - '-enc'
+    - '-EncodedCommand'
 
   condition: selection
 
