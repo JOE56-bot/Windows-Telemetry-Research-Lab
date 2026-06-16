@@ -1,4 +1,4 @@
 DeviceProcessEvents
 | where FileName =~ "powershell.exe"
-| where ProcessCommandLine has "-enc"
+| where ProcessCommandLine has_any ("-enc","-EncodedCommand")
 | project TimeGenerated, AccountName, ProcessCommandLine, InitiatingProcessFileName
