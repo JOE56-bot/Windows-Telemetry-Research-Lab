@@ -27,7 +27,8 @@ Sysmon Event ID 1
 
 ### Command Line Observations
 
-<img width="568" height="600" alt="Screenshot 2026-07-06 215048" src="https://github.com/user-attachments/assets/966a9b29-ba09-4878-a4a6-0c5f10f7bb5d" />
+<img width="601" height="601" alt="Screenshot 2026-07-06 214838" src="https://github.com/user-attachments/assets/fdd61a72-3878-45ee-a72b-ff170241b41f" />
+
 
 <img width="568" height="600" alt="Screenshot 2026-07-06 215048" src="https://github.com/user-attachments/assets/9d783d9b-a150-4100-bf8f-094378fe0f1a" />
 
