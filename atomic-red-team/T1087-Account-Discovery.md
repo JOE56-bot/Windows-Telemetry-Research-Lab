@@ -133,6 +133,16 @@ No suspicious parent-child relationships or privilege escalation behavior were i
 
 <img width="596" height="199" alt="Screenshot 2026-08-01 204234" src="https://github.com/user-attachments/assets/6d3e6244-a187-460c-a7cb-5101ac3b5bb1" />
 
+- whoami.exe
+
+<img width="620" height="433" alt="Screenshot 2026-08-01 210122" src="https://github.com/user-attachments/assets/e16d4bc2-bc93-4038-a15c-74811b43ace6" />
+
+<img width="622" height="436" alt="Screenshot 2026-08-01 210206" src="https://github.com/user-attachments/assets/c4f661d4-1fee-4ecd-a64d-97de903074ea" />
+
+<img width="624" height="434" alt="Screenshot 2026-08-01 210530" src="https://github.com/user-attachments/assets/22ba3ed5-6ab7-4ee9-b8d2-e3ff237236c8" />
+
+- net.exe
+
 <img width="622" height="436" alt="Screenshot 2026-08-01 204745" src="https://github.com/user-attachments/assets/3a1c0fdd-1191-4d2d-b06e-20dcf513a963" />
 
 <img width="627" height="434" alt="Screenshot 2026-08-01 204813" src="https://github.com/user-attachments/assets/7ce49d97-3b97-44fc-98e9-d4ca32e33d64" />
