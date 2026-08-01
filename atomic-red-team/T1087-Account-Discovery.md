@@ -131,17 +131,6 @@ No suspicious parent-child relationships or privilege escalation behavior were i
 
 ## Evidence
 
-Include screenshots of:
-
-- PowerShell commands executed
-- Sysmon Event ID 1 for `whoami.exe`
-- Sysmon Event ID 1 for `net.exe`
-- Event Viewer details showing Image, ParentImage, and CommandLine
-
----
-
-## Screenshots 
-
 <img width="596" height="199" alt="Screenshot 2026-08-01 204234" src="https://github.com/user-attachments/assets/6d3e6244-a187-460c-a7cb-5101ac3b5bb1" />
 
 <img width="622" height="436" alt="Screenshot 2026-08-01 204745" src="https://github.com/user-attachments/assets/3a1c0fdd-1191-4d2d-b06e-20dcf513a963" />
@@ -150,9 +139,7 @@ Include screenshots of:
 
 <img width="618" height="434" alt="Screenshot 2026-08-01 204914" src="https://github.com/user-attachments/assets/04c8ec54-d548-4d5e-b968-0c473c9b5162" />
 
-
-
-
+---
 
 ## Lessons Learned
 
