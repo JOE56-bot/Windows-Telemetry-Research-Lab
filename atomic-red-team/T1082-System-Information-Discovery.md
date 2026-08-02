@@ -142,7 +142,32 @@ Include screenshots of:
 - PowerShell commands
 - Sysmon Event ID 1 entries
 - Event Viewer Details tab
-- GitHub documentation
+
+<img width="836" height="592" alt="Screenshot 2026-08-02 200927" src="https://github.com/user-attachments/assets/329fccff-8af6-4db6-83ea-fdac9d9605e8" />
+
+<img width="840" height="559" alt="Screenshot 2026-08-02 201108" src="https://github.com/user-attachments/assets/ccd31e06-6e1f-4a4b-9213-1f46646726cb" />
+
+- systeminfo.exe
+
+<img width="620" height="433" alt="Screenshot 2026-08-02 202340" src="https://github.com/user-attachments/assets/7894f233-1bf1-4609-b928-1e3692aa260b" />
+
+<img width="621" height="433" alt="Screenshot 2026-08-02 202438" src="https://github.com/user-attachments/assets/e202422a-0268-454b-a1be-e6d729f17396" />
+
+
+- hostname.exe
+
+<img width="620" height="434" alt="Screenshot 2026-08-02 202755" src="https://github.com/user-attachments/assets/83dbd12f-8ec8-4388-b6e5-2441b0d88adc" />
+
+<img width="621" height="437" alt="Screenshot 2026-08-02 202838" src="https://github.com/user-attachments/assets/00308190-ede0-4986-8f44-8f2fc4f65975" />
+
+
+- wmic.exe
+
+<img width="622" height="437" alt="Screenshot 2026-08-02 201600" src="https://github.com/user-attachments/assets/eef7fd31-9056-4d29-b09d-d50ecb5e301c" />
+
+<img width="618" height="433" alt="Screenshot 2026-08-02 201631" src="https://github.com/user-attachments/assets/9b120cd5-a0d0-4173-91e9-ab6d591edb04" />
+
+
 
 ---
 
