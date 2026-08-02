@@ -149,10 +149,35 @@ Include screenshots of:
 - Event Viewer Details tab
 - GitHub documentation
 
+<img width="609" height="601" alt="Screenshot 2026-08-02 204426" src="https://github.com/user-attachments/assets/c3e92d21-580b-48c7-a7c9-6367f5c4f8f6" />
+
+<img width="609" height="603" alt="Screenshot 2026-08-02 204517" src="https://github.com/user-attachments/assets/b72a6bcc-88f4-4811-b41a-a7c73186654e" />
+
+<img width="574" height="603" alt="Screenshot 2026-08-02 204545" src="https://github.com/user-attachments/assets/fc5c2d0a-7138-4e01-80df-542ef1f5de0c" />
+
 - ipconfig.exe
+
+<img width="623" height="436" alt="Screenshot 2026-08-02 204942" src="https://github.com/user-attachments/assets/6256b6e9-a456-4ca9-ae83-fde4523e18d0" />
+
+<img width="622" height="437" alt="Screenshot 2026-08-02 205045" src="https://github.com/user-attachments/assets/562b3735-635a-427c-aa46-ede74fee2d5d" />
+
 - route.exe
+
+<img width="623" height="439" alt="Screenshot 2026-08-02 205410" src="https://github.com/user-attachments/assets/35c9374a-1136-482c-92ab-1484d6151de7" />
+
+<img width="621" height="437" alt="Screenshot 2026-08-02 205448" src="https://github.com/user-attachments/assets/b437d22b-90e4-4f11-a1ec-53b7f93d990c" />
+
 - arp.exe
+
+<img width="620" height="434" alt="Screenshot 2026-08-02 205632" src="https://github.com/user-attachments/assets/0f18edbc-b4f1-4fe7-bbf4-cf76869e7eae" />
+
+<img width="622" height="436" alt="Screenshot 2026-08-02 205701" src="https://github.com/user-attachments/assets/9cd5ceaa-6d45-4880-a5b4-dcbfa6d409c3" />
+
 - netstat.exe
+
+<img width="621" height="438" alt="Screenshot 2026-08-02 205846" src="https://github.com/user-attachments/assets/1de1db3a-95bd-445a-af6a-cb70a76c861d" />
+
+<img width="619" height="433" alt="Screenshot 2026-08-02 205921" src="https://github.com/user-attachments/assets/aef0bbd9-be04-4138-844e-8cd664b9e7c0" />
 
 ---
 
