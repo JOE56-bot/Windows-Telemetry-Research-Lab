@@ -406,8 +406,8 @@ Currently building hands-on cybersecurity projects focused on:
 
 # 🤝 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/yourprofile
-- GitHub: https://github.com/yourusername
+- LinkedIn: www.linkedin.com/in/jose-van-schalkwyk-288775266
+- GitHub: [https://github.com/yourusername](https://github.com/JOE56-bot)
 
 ---
 
