@@ -1,8 +1,8 @@
 title: Suspicious Office Application Spawning Command Execution
-id: 9f2c1a8b-4e3d-4a77-8b12-office-lolbin
+id: 188554ea-7308-4b2f-a89b-e235f900a73d
 status: experimental
 description: Detects Office applications spawning command or scripting engines which may indicate malicious macro or phishing activity.
-author: Your Name
+author: JOE56-bot
 date: 2026-06-14
 
 logsource:

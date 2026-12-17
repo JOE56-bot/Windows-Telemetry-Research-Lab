@@ -1,8 +1,8 @@
 title: Encoded PowerShell Execution Detected
-id: 7c3a1f2e-9d2b-4c5a-8f44-encoded-powershell
+id: 5caebdd8-7494-464a-a78c-fc9c810d13c8
 status: experimental
 description: Detects PowerShell execution with encoded command arguments which is commonly used for obfuscation.
-author: Your Name
+author: JOE56-bot
 date: 2026-06-14
 logsource:
   product: windows
@@ -10,11 +10,10 @@ logsource:
 
 detection:
   selection:
-  Image|endswith: '\powershell.exe'
-  CommandLine|contains:
-    - '-enc'
-    - '-EncodedCommand'
-
+    Image|endswith: '\powershell.exe'
+    CommandLine|contains:
+      - '-enc'
+      - '-EncodedCommand'
   condition: selection
 
 fields:
