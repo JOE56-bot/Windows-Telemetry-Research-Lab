@@ -1,4 +1,4 @@
 DeviceProcessEvents
 | where InitiatingProcessFileName in~ ("winword.exe", "excel.exe", "outlook.exe", "cmd.exe")
 | where FileName in~ ("powershell.exe", "cmd.exe", "wscript.exe", "cscript.exe")
-| project TimeGenerated, AccountName, FileName, InitiatingProcessFileName, ProcessCommandLine
+| project Timestamp, AccountName, FileName, InitiatingProcessFileName, ProcessCommandLine

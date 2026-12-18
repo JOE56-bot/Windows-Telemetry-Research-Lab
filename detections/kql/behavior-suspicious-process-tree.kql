@@ -12,10 +12,10 @@ DeviceProcessEvents
     "cscript.exe",
     "mshta.exe"
 )
-| project TimeGenerated,
+| project Timestamp,
           AccountName,
           FileName,
           ProcessCommandLine,
           InitiatingProcessFileName,
           InitiatingProcessCommandLine
-| order by TimeGenerated desc
+| order by Timestamp desc
